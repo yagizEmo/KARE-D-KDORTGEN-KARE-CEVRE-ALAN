@@ -1,0 +1,21 @@
+F:\nesne tabanlı yagız\sınav çalışması\daire alan cevre\daire alan cevre\bin\Debug\daire alan cevre.exe.config
+C:\Users\yagiz\Desktop\yagiznesnetaban\nesne tabanlı yagız\sınav çalışması\daire alan cevre\daire alan cevre\bin\Debug\daire alan cevre.exe.config
+C:\Users\yagiz\Desktop\yagiznesnetaban\nesne tabanlı yagız\sınav çalışması\daire alan cevre\daire alan cevre\bin\Debug\daire alan cevre.exe
+C:\Users\yagiz\Desktop\yagiznesnetaban\nesne tabanlı yagız\sınav çalışması\daire alan cevre\daire alan cevre\bin\Debug\daire alan cevre.pdb
+C:\Users\yagiz\Desktop\yagiznesnetaban\nesne tabanlı yagız\sınav çalışması\daire alan cevre\daire alan cevre\obj\Debug\daire alan cevre.csproj.AssemblyReference.cache
+C:\Users\yagiz\Desktop\yagiznesnetaban\nesne tabanlı yagız\sınav çalışması\daire alan cevre\daire alan cevre\obj\Debug\daire_alan_cevre.Form1.resources
+C:\Users\yagiz\Desktop\yagiznesnetaban\nesne tabanlı yagız\sınav çalışması\daire alan cevre\daire alan cevre\obj\Debug\daire_alan_cevre.Properties.Resources.resources
+C:\Users\yagiz\Desktop\yagiznesnetaban\nesne tabanlı yagız\sınav çalışması\daire alan cevre\daire alan cevre\obj\Debug\daire alan cevre.csproj.GenerateResource.cache
+C:\Users\yagiz\Desktop\yagiznesnetaban\nesne tabanlı yagız\sınav çalışması\daire alan cevre\daire alan cevre\obj\Debug\daire alan cevre.csproj.CoreCompileInputs.cache
+C:\Users\yagiz\Desktop\yagiznesnetaban\nesne tabanlı yagız\sınav çalışması\daire alan cevre\daire alan cevre\obj\Debug\daire alan cevre.exe
+C:\Users\yagiz\Desktop\yagiznesnetaban\nesne tabanlı yagız\sınav çalışması\daire alan cevre\daire alan cevre\obj\Debug\daire alan cevre.pdb
+C:\Users\yagiz\Desktop\DİKDÖRTGEN KARE ÇEVRE ALAN\703 yağız emre akyol kare dikdörtgen\daire alan cevre\bin\Debug\daire alan cevre.exe.config
+C:\Users\yagiz\Desktop\DİKDÖRTGEN KARE ÇEVRE ALAN\703 yağız emre akyol kare dikdörtgen\daire alan cevre\bin\Debug\daire alan cevre.exe
+C:\Users\yagiz\Desktop\DİKDÖRTGEN KARE ÇEVRE ALAN\703 yağız emre akyol kare dikdörtgen\daire alan cevre\bin\Debug\daire alan cevre.pdb
+C:\Users\yagiz\Desktop\DİKDÖRTGEN KARE ÇEVRE ALAN\703 yağız emre akyol kare dikdörtgen\daire alan cevre\obj\Debug\daire alan cevre.csproj.AssemblyReference.cache
+C:\Users\yagiz\Desktop\DİKDÖRTGEN KARE ÇEVRE ALAN\703 yağız emre akyol kare dikdörtgen\daire alan cevre\obj\Debug\daire_alan_cevre.Form1.resources
+C:\Users\yagiz\Desktop\DİKDÖRTGEN KARE ÇEVRE ALAN\703 yağız emre akyol kare dikdörtgen\daire alan cevre\obj\Debug\daire_alan_cevre.Properties.Resources.resources
+C:\Users\yagiz\Desktop\DİKDÖRTGEN KARE ÇEVRE ALAN\703 yağız emre akyol kare dikdörtgen\daire alan cevre\obj\Debug\daire alan cevre.csproj.GenerateResource.cache
+C:\Users\yagiz\Desktop\DİKDÖRTGEN KARE ÇEVRE ALAN\703 yağız emre akyol kare dikdörtgen\daire alan cevre\obj\Debug\daire alan cevre.csproj.CoreCompileInputs.cache
+C:\Users\yagiz\Desktop\DİKDÖRTGEN KARE ÇEVRE ALAN\703 yağız emre akyol kare dikdörtgen\daire alan cevre\obj\Debug\daire alan cevre.exe
+C:\Users\yagiz\Desktop\DİKDÖRTGEN KARE ÇEVRE ALAN\703 yağız emre akyol kare dikdörtgen\daire alan cevre\obj\Debug\daire alan cevre.pdb
